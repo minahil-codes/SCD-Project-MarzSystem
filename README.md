@@ -1,4 +1,5 @@
-# MARZ E-Commerce System — Code Refactoring & Exception Handling
+# MARZ E-Commerce System 
+Code Refactoring & Exception Handling
 
 ## About This Project
 This project takes a poorly-structured, single-file e-commerce system (`MarzSystemLegacy.java`) 
